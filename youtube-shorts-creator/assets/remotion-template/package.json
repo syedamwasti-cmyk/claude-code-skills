@@ -1,0 +1,27 @@
+{
+  "name": "youtube-shorts-creator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "npx remotion studio",
+    "render": "npx remotion render YouTubeShort out/output.mp4",
+    "render-thumbnail": "npx remotion still Thumbnail out/thumbnail.png"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "@remotion/captions": "^4.0.0",
+    "@remotion/gif": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/install-whisper-cpp": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "3.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}

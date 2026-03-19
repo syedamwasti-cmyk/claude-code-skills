@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "idea": "5 mind-blowing space facts",
+    "title": "5 Mind-Blowing Space Facts",
+    "generated_at": "2026-02-24T10:30:00Z",
+    "target_duration_seconds": 45,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "voice_id": "21m00Tcm4TlvDq8ikWAM",
+    "voice_name": "Rachel",
+    "tts_model": "eleven_turbo_v2_5",
+    "style": "Educational, dramatic lighting, cinematic, deep space colors",
+    "visual_mode": "mixed",
+    "music": {
+      "prompt": "mysterious ambient space documentary background music, subtle synth pads, slow tempo",
+      "filename": null,
+      "volume": 0.15,
+      "duck_volume": 0.05,
+      "fade_in_ms": 1000,
+      "fade_out_ms": 2000
+    },
+    "show_progress_bar": false,
+    "progress_bar_color": "#FFD700",
+    "use_whisper_captions": true,
+    "loop_ending": false,
+    "caption_style": {
+      "highlight_color": "#FFD700",
+      "text_color": "#FFFFFF",
+      "font_size": 52
+    }
+  },
+  "segments": [
+    {
+      "id": "segment-01",
+      "type": "image",
+      "narration_text": "Here are five space facts that will absolutely blow your mind.",
+      "duration_seconds": 5,
+      "visual_prompt": "Bold 3D metallic text '5 MIND-BLOWING SPACE FACTS' floating in deep space, surrounded by purple and blue cosmic nebula dust, twinkling stars in the background, portrait orientation 9:16, dramatic cinematic lighting with lens flare",
+      "negative_prompt": null,
+      "ken_burns_preset": "zoom-in-slow",
+      "transition": "fade",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": null,
+      "is_hook": true
+    },
+    {
+      "id": "segment-02",
+      "type": "video",
+      "narration_text": "A single teaspoon of neutron star material weighs about six billion tons. That's heavier than every building on Earth combined.",
+      "duration_seconds": 8,
+      "visual_prompt": "A luminous silver teaspoon floating in the void of space near a rapidly spinning neutron star emitting powerful beams of blue light, tiny particles and debris being gravitationally pulled toward the spoon, dramatic cosmic lighting, slow camera orbit, portrait 9:16 framing",
+      "negative_prompt": "blurry, text overlay, watermark, low quality, distorted",
+      "ken_burns_preset": null,
+      "transition": "slide-left",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "text_overlay": {
+        "text": "6 BILLION TONS",
+        "position": "top",
+        "style": "bold-fact",
+        "animateIn": "spring-pop",
+        "delayFrames": 30
+      },
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": {
+        "prompt": "deep cinematic whoosh transition sound",
+        "filename": null,
+        "volume": 0.5
+      },
+      "is_hook": false,
+      "giphy_search": null,
+      "giphy_overlay": {
+        "search": "fire emoji",
+        "position": "top-right",
+        "scale": 0.2
+      }
+    },
+    {
+      "id": "segment-03",
+      "type": "image",
+      "narration_text": "If the Sun were the size of a beach ball, Earth would be the size of a pea, about 150 feet away.",
+      "duration_seconds": 6,
+      "visual_prompt": "A clean infographic on a dark starry background comparing the Sun as a large glowing beach ball on the left to a tiny green pea-sized Earth on the right, with a dotted line showing 150 feet distance between them, clean sans-serif labels, portrait 9:16 layout, educational style",
+      "negative_prompt": null,
+      "ken_burns_preset": "zoom-out-slow",
+      "transition": "fade",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": null,
+      "is_hook": false
+    },
+    {
+      "id": "segment-04",
+      "type": "gif",
+      "narration_text": "There's a giant cloud of alcohol in space. It's called Sagittarius B2, and it contains enough ethanol to fill 400 trillion trillion pints of beer.",
+      "duration_seconds": 8,
+      "visual_prompt": "A breathtaking nebula cloud glowing with warm amber and golden tones",
+      "negative_prompt": null,
+      "ken_burns_preset": null,
+      "transition": "wipe-left",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": {
+        "prompt": "magical shimmer whoosh transition",
+        "filename": null,
+        "volume": 0.4
+      },
+      "is_hook": false,
+      "giphy_search": "mind blown explosion reaction",
+      "giphy_overlay": null
+    },
+    {
+      "id": "segment-05",
+      "type": "image",
+      "narration_text": "A day on Venus is longer than its year. It takes 243 Earth days to rotate once, but only 225 days to orbit the Sun.",
+      "duration_seconds": 6,
+      "visual_prompt": "A stunning photorealistic rendering of Venus slowly rotating against a black space background, with the Sun visible in the distance, circular orbital path lines drawn in glowing blue, numbers '243 days' and '225 days' elegantly displayed, portrait 9:16 composition, clean dark background",
+      "negative_prompt": null,
+      "ken_burns_preset": "pan-right",
+      "transition": "fade",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "text_overlay": {
+        "text": "243 vs 225 DAYS",
+        "position": "center",
+        "style": "callout",
+        "animateIn": "spring-slide",
+        "delayFrames": 20
+      },
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": null,
+      "is_hook": false
+    },
+    {
+      "id": "segment-06",
+      "type": "video",
+      "narration_text": "The largest known star, UY Scuti, is so massive that if placed in our solar system, its surface would extend past the orbit of Jupiter.",
+      "duration_seconds": 8,
+      "visual_prompt": "An enormously bloated red supergiant star filling most of the frame, with tiny planetary orbits of Mercury, Venus, Earth, Mars, and Jupiter shown as thin bright rings dwarfed by the star's immense surface, the star pulses gently with deep red and orange hues, slow camera pull-back revealing the full scale, portrait 9:16, cinematic awe-inspiring perspective",
+      "negative_prompt": "blurry, cartoon style, low resolution, text overlay",
+      "ken_burns_preset": null,
+      "transition": "clock-wipe",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.3,
+      "transition_sfx": null,
+      "is_hook": false
+    },
+    {
+      "id": "segment-07",
+      "type": "image",
+      "narration_text": "Follow for more mind-blowing facts about our universe.",
+      "duration_seconds": 4,
+      "visual_prompt": "Sleek modern outro card with text 'FOLLOW FOR MORE' in bold white sans-serif font centered on a dark gradient background of deep purple to black, subtle star particles floating, a glowing subscribe button icon at the bottom, portrait 9:16 layout, clean and minimal",
+      "negative_prompt": null,
+      "ken_burns_preset": "zoom-out-center",
+      "transition": "fade",
+      "asset_filename": null,
+      "actual_duration_seconds": null,
+      "audio_filename": null,
+      "audio_duration_seconds": null,
+      "padding_seconds": 0.5,
+      "transition_sfx": null,
+      "is_hook": false
+    }
+  ],
+  "narration": {
+    "full_script": "Here are five space facts that will absolutely blow your mind. A single teaspoon of neutron star material weighs about six billion tons. That's heavier than every building on Earth combined. If the Sun were the size of a beach ball, Earth would be the size of a pea, about 150 feet away. There's a giant cloud of alcohol in space. It's called Sagittarius B2, and it contains enough ethanol to fill 400 trillion trillion pints of beer. A day on Venus is longer than its year. It takes 243 Earth days to rotate once, but only 225 days to orbit the Sun. The largest known star, UY Scuti, is so massive that if placed in our solar system, its surface would extend past the orbit of Jupiter. Follow for more mind-blowing facts about our universe.",
+    "estimated_duration_seconds": 45,
+    "audio_filename": null,
+    "actual_duration_seconds": null,
+    "captions_filename": null
+  },
+  "thumbnail": {
+    "prompt": "Eye-catching YouTube thumbnail in 16:9 landscape: dramatic cosmic scene with bold yellow 3D text '5 SPACE FACTS' in the center with a dark outline, a glowing blue neutron star on the left emitting beams of light, vibrant purple and blue nebula colors in the background, an astronaut silhouette looking up in awe on the right side, high contrast and saturation for maximum click appeal",
+    "aspect_ratio": "16:9",
+    "filename": "thumbnail.png"
+  }
+}

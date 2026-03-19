@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "config_version": "2.0.0",
+    "config_path": "C:\\Users\\eckme\\ai-productivity\\content-config.json",
+    "niche": "AI tools for productivity",
+    "generated_at": "2026-02-09T15:30:00",
+    "start_date": "2026-02-10",
+    "end_date": "2026-02-10",
+    "total_days": 1,
+    "total_posts": 7,
+    "total_images": 9
+  },
+  "themes": [
+    "AI-powered workflow automation",
+    "Tool reviews and comparisons",
+    "Productivity tips using AI",
+    "Future of work with AI",
+    "Beginner-friendly AI guides"
+  ],
+  "posts": [
+    {
+      "id": "day1-post01",
+      "date": "2026-02-10",
+      "time": "08:30",
+      "platforms": ["linkedin"],
+      "text": "The productivity paradox: we have more AI tools than ever, yet most professionals still struggle with the same time management challenges.\n\nHere's what I've learned after testing 50+ AI productivity tools this year:\n\nThe tool doesn't matter nearly as much as the system you build around it.\n\nThe highest performers I've worked with all share one trait: they pick ONE tool and go deep, rather than surface-skimming across ten.\n\nMy recommendation? Start with your biggest time sink. Find one AI tool that addresses it. Use it for 30 days before adding anything else.\n\nWhat's your biggest productivity bottleneck right now?\n\n#AIProductivity #FutureOfWork #ProductivityTips",
+      "hashtags": ["#AIProductivity", "#FutureOfWork", "#ProductivityTips"],
+      "images": [
+        {
+          "generate": true,
+          "prompt": "Clean modern minimalist style, blue and white color scheme, professional mood. A social media graphic with bold white sans-serif text reading 'One Tool. Thirty Days. Real Results.' centered on the image, overlaid on a blurred photo of a professional reviewing AI productivity analytics on a large monitor showing before-and-after time savings graphs, dark blue gradient overlay for text readability, 16:9 wide landscape",
+          "aspect_ratio": "16:9",
+          "filename": "day1-linkedin-ai-workspace.jpg"
+        }
+      ],
+      "theme": "AI-powered workflow automation",
+      "content_type": "thought-leadership"
+    },
+    {
+      "id": "day1-post02",
+      "date": "2026-02-10",
+      "time": "09:00",
+      "platforms": ["twitter"],
+      "text": "Hot take: The best AI tool is the one you actually use consistently.\n\nStop tool-hopping. Pick one. Master it.\n\nYour productivity will thank you.",
+      "hashtags": [],
+      "images": [],
+      "theme": "Productivity tips using AI",
+      "content_type": "engagement"
+    },
+    {
+      "id": "day1-post03",
+      "date": "2026-02-10",
+      "time": "10:00",
+      "platforms": ["instagram"],
+      "text": "Day 1 of 5: The AI writing tool that replaced my entire research workflow...\n\nI used to spend 3+ hours researching every article. Now? 20 minutes.\n\nHere's exactly how I use it (swipe for the breakdown):\n\nSlide 1: The problem\nSlide 2: The tool\nSlide 3: My exact workflow\nSlide 4: The results\nSlide 5: How to get started\n\nTomorrow: the organizer that keeps every project on track. You won't want to miss it.\n\nSave this for later!\n\n#AITools #Productivity #WorkSmarter #AIWorkflow #TechTips #ArtificialIntelligence #ProductivityHacks #FutureOfWork #WorkflowAutomation #AIForBusiness #DigitalProductivity #SmartWork #TechTools #AIApps #ProductivityTools",
+      "hashtags": ["#AITools", "#Productivity", "#WorkSmarter", "#AIWorkflow", "#TechTips", "#ArtificialIntelligence", "#ProductivityHacks", "#FutureOfWork", "#WorkflowAutomation", "#AIForBusiness", "#DigitalProductivity", "#SmartWork", "#TechTools", "#AIApps", "#ProductivityTools"],
+      "images": [
+        {
+          "generate": true,
+          "prompt": "Slide 1 of 5: Title card with bold white uppercase sans-serif text reading 'Day 1: The AI Writing Tool That Replaced My Research Workflow' centered on a deep navy blue background with subtle geometric grid pattern, clean blue and white minimalist design, square 1:1 format, small '5 Days of AI Tools' series badge in top-left corner",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-series-tools-01.jpg"
+        },
+        {
+          "generate": true,
+          "prompt": "Slide 2 of 5: Clean blue and white minimalist design matching slide 1, square format. The problem: a person overwhelmed by dozens of open browser tabs during research, stressed expression, overhead camera angle showing cluttered screen, bold white text reading 'The Problem: 3+ Hours of Manual Research' at the top, navy blue bottom banner",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-series-tools-02.jpg"
+        },
+        {
+          "generate": true,
+          "prompt": "Slide 3 of 5: Clean blue and white minimalist design matching slide 1, square format. Infographic showing the AI research workflow in 3 steps: Step 1 icon of a search magnifying glass labeled 'Ask AI', Step 2 icon of organized documents labeled 'AI Summarizes Sources', Step 3 icon of a finished article labeled 'Draft in 20 Min', connected by blue arrow lines flowing left to right, white background with blue accent elements",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-series-tools-03.jpg"
+        },
+        {
+          "generate": true,
+          "prompt": "Slide 4 of 5: Clean blue and white minimalist design matching slide 1, square format. Split-screen comparison divided by a clean vertical white line — left side labeled 'Before' in red showing '3+ Hours' with a clock icon and faded stressed researcher, cool gray tint; right side labeled 'After' in green showing '20 Minutes' with a checkmark icon and confident person at laptop, warm golden tint",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-series-tools-04.jpg"
+        },
+        {
+          "generate": true,
+          "prompt": "Slide 5 of 5: Clean blue and white minimalist design matching slide 1, square format. Call-to-action card with bold white text reading 'Try It: Start Your Next Research Task with AI' at the top, below it three numbered steps in clean blue boxes: '1. Pick a topic', '2. Ask AI to research', '3. Review the summary', navy blue background with subtle blue glow accent, '5 Days of AI Tools' series badge in bottom-right corner",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-series-tools-05.jpg"
+        }
+      ],
+      "theme": "Tool reviews and comparisons",
+      "content_type": "carousel",
+      "series": {
+        "name": "5 Days of AI Tools",
+        "day_number": 1,
+        "total_days": 5
+      }
+    },
+    {
+      "id": "day1-post04",
+      "date": "2026-02-10",
+      "time": "12:00",
+      "platforms": ["facebook"],
+      "text": "Quick question for everyone: What's the ONE task at work that eats up most of your time?\n\nFor me, it was research and writing. Then I found an AI tool that cut my research time by 80%.\n\nI'm sharing my top 5 AI productivity tools this week. Drop your biggest time-waster below and I'll try to find a tool that helps!",
+      "hashtags": [],
+      "images": [],
+      "theme": "Community engagement",
+      "content_type": "community"
+    },
+    {
+      "id": "day1-post05",
+      "date": "2026-02-10",
+      "time": "13:00",
+      "platforms": ["twitter"],
+      "text": "What's the one AI tool you couldn't live without in 2026?\n\nI'll go first: Claude for research and writing.\n\nYour turn:",
+      "hashtags": [],
+      "images": [],
+      "theme": "Tool reviews and comparisons",
+      "content_type": "engagement"
+    },
+    {
+      "id": "day1-post06",
+      "date": "2026-02-10",
+      "time": "17:00",
+      "platforms": ["twitter"],
+      "text": "Unpopular opinion: You don't need 10 AI tools.\n\nYou need:\n- 1 for writing\n- 1 for organizing\n- 1 for scheduling\n\nThat's it. Everything else is a distraction.\n\nFollow for daily AI tips.\n\n#AIProductivity",
+      "hashtags": ["#AIProductivity"],
+      "images": [
+        {
+          "generate": true,
+          "prompt": "Clean modern minimalist style, blue and white color scheme, professional mood. A social media graphic with bold white uppercase text reading 'You Only Need 3 AI Tools' centered at the top, below it three clean flat icons in a row — a pen icon labeled 'Writing', a folder icon labeled 'Organizing', a calendar icon labeled 'Scheduling' — each in a blue rounded card, connected by subtle dotted lines, dark navy background, 16:9 wide landscape format",
+          "aspect_ratio": "16:9",
+          "filename": "day1-twitter-three-tools.jpg"
+        }
+      ],
+      "theme": "Productivity tips using AI",
+      "content_type": "value"
+    },
+    {
+      "id": "day1-post07",
+      "date": "2026-02-10",
+      "time": "19:00",
+      "platforms": ["instagram"],
+      "text": "Behind the scenes: How I actually use AI in my daily workflow\n\n6:30 AM - AI summarizes overnight emails\n8:00 AM - AI generates meeting prep notes\n10:00 AM - AI helps draft content (like this post!)\n12:00 PM - AI organizes afternoon priorities\n3:00 PM - AI transcribes client calls\n5:00 PM - AI creates tomorrow's schedule\n\nIt's not about replacing what you do. It's about amplifying how you do it.\n\nShare with someone who needs this!\n\n#AITools #Productivity #WorkSmarter #BehindTheScenes #AIWorkflow #DailyRoutine #ProductivityHacks #TechLife #WorkFromHome #AIForEveryone #DigitalProductivity #TimeManagement #SmartWork #TechTools #WorkflowTips",
+      "hashtags": ["#AITools", "#Productivity", "#WorkSmarter", "#BehindTheScenes", "#AIWorkflow", "#DailyRoutine", "#ProductivityHacks", "#TechLife", "#WorkFromHome", "#AIForEveryone", "#DigitalProductivity", "#TimeManagement", "#SmartWork", "#TechTools", "#WorkflowTips"],
+      "images": [
+        {
+          "generate": true,
+          "prompt": "Clean modern minimalist style, blue and white color scheme, warm professional mood. A behind-the-scenes overhead flat-lay shot of a real daily AI workflow in action: a laptop screen showing an AI email summary tool with highlighted key points, a phone beside it displaying a calendar with color-coded AI-generated meeting prep notes, a small notebook open with handwritten time blocks from 6:30 AM to 5:00 PM, soft warm morning window light from top-left, shallow depth of field, 1:1 square composition",
+          "aspect_ratio": "1:1",
+          "filename": "day1-ig-behind-scenes.jpg"
+        }
+      ],
+      "theme": "Behind the scenes",
+      "content_type": "behind-the-scenes"
+    }
+  ]
+}

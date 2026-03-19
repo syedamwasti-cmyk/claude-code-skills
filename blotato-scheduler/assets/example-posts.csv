@@ -1,0 +1,15 @@
+date,time,text,media,platforms
+2026-02-10,09:00,"Good morning! Starting the week with some exciting news.",announcement.jpg,twitter;instagram;linkedin
+2026-02-10,14:00,"Behind the scenes of today's project.",bts.mp4,instagram;tiktok
+2026-02-10,19:00,"Quick tip for productivity: batch your tasks!",tip-graphic.png,twitter;threads;bluesky
+2026-02-11,10:00,"Happy Tuesday! What are you working on today?",,twitter;linkedin
+2026-02-11,15:00,"New tutorial just dropped!",tutorial.mp4;thumbnail.jpg,youtube
+2026-02-11,20:00,"Evening thoughts on AI and creativity.",ai-post.jpg,instagram;facebook;linkedin
+2026-02-12,09:00,"Wednesday wisdom: consistency beats perfection.",,twitter;threads
+2026-02-12,12:00,"Lunchtime livestream announcement!",livestream-promo.jpg,instagram;facebook;tiktok
+2026-02-12,18:00,"Here's what I learned this week.",carousel1.jpg;carousel2.jpg;carousel3.jpg,instagram;linkedin
+2026-02-13,10:00,"Throwback to when this all started.",throwback.jpg,instagram;facebook
+2026-02-13,14:00,"Quick demo of the new feature.",demo.mp4,twitter;linkedin;tiktok
+2026-02-13,21:00,"Weekend plans? I'll be working on something special...",,twitter;threads;bluesky
+2026-02-14,09:00,"Happy Valentine's Day! Sending love to this amazing community.",valentines.jpg,twitter;instagram;facebook;linkedin
+2026-02-14,17:00,"Special Valentine's discount - link in bio!",promo.jpg,instagram;tiktok
